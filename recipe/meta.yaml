@@ -1,15 +1,15 @@
 {% set name = "qp" %}
-{% set version = "1.1.2" %}
-{% set python_min = "3.11" %}
+{% set version = "1.2.0" %}
+{% set python_min = "3.12" %}
 
 package:
   name: {{ name|lower }}
-  version: {{ version }}
+  version: "{{ version }}"
 
 source:
   fn: {{ name }}-{{ version }}.tar.gz
-  url: https://pypi.org/packages/source/q/qp-prob/qp_prob-{{ version }}.tar.gz
-  sha256: 669bc4d99515810b6b9b9dd7e241c2b42c04efa8e92b697ae3291cc0b13f3a40
+  url: https://files.pythonhosted.org/packages/source/q/qp-prob/qp_prob-{{ version }}.tar.gz
+  sha256: 7c1194641426463a095f919782556979cdce2a3f985f6bb7fc0bb4a0abd68338
 
 build:
   number: 0
